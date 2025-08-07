@@ -1,0 +1,11 @@
+.{
+margin:0;
+Padding:0;
+box-sizing: border-box
+}
+.bg_dark{
+background-color: #757678;
+}
+.card{
+ margin-top: 50px;
+}
